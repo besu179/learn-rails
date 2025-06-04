@@ -5,4 +5,5 @@ class User < ApplicationRecord
                               message: "must be a valid email address" }, uniqueness: true
 
   has_secure_password
+  validates :password, presence: true, length: { minimum: 6 }
 end
