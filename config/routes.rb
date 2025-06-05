@@ -7,4 +7,6 @@ Rails.application.routes.draw do
   get "/contact", to: "static_pages#contact"
 
   get "up" => "rails/health#show", as: :rails_health_check
+
+  resources :users
 end
