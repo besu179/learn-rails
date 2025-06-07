@@ -5,9 +5,11 @@
             <ul class="nav navbar-nav navbar-right" style='display: flex; justify-content: space-between'>
                 <li><%= link_to "Home", root_path %></li>
                 <li><%= link_to "Help", help_path %></li>
+
                 <% if logged_in? %>
                     <li><%= link_to "Log out", logout_path, data: { "turbo-method": :delete } %></li>
-
+                    <li><%= link_to "All Users", users_path %></li>
+                    <li><%= link_to "Setting", edit_user_path(current_user) %></li>
                     <li><%= link_to "Users", '#' %></li>
                     <li class="dropdown"><a href="#" id="account" class="dropdown-toggle">Account <b class="caret"></b></a>
                         <ul id="dropdown-menu" class="dropdown-menu">
