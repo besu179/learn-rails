@@ -49,6 +49,17 @@ class User < ApplicationRecord
     remember_digest || remember
   end
 
+  # Returns true if the given token matches the digest.
+  def authenticated?(attribute, token)
+  digest = send("#{attribute}_digest")
+  return false if digest.nil?
+  BCrypt::Password.new(digest).is_password?(token)
+  end
+
+  # activate
+  def activate
+    update_columns(activated: true, activated_at: Time.zone.now)
+  end
   private
 
   # Converts email to all lowercase.
