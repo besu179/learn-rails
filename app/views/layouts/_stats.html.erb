@@ -1,0 +1,16 @@
+<% @user ||= current_user %>
+<div class="d-flex justify-content-center align-items-center">
+  <a href="<%= following_user_path(@user) %>" class="btn btn-outline-primary m-2">
+    <span class="fw-bold">
+      <%= @user.following.count %>
+    </span>
+    Following
+  </a>
+  <a href="<%= followers_user_path(@user) %>" class="btn btn-outline-primary m-2">
+    <span class="fw-bold">
+      <%= @user.followers.count %>
+    </span>
+    Followers
+  </a>
+</div>
+
