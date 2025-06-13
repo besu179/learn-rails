@@ -1,9 +1,14 @@
-# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+# test/fixtures/users.yml
+one:
+  name: "Michael Example"
+  email: "michael@example.com"
+  password_digest: <%= BCrypt::Password.create('password') %>
+  activated: true
+  activated_at: <%= Time.zone.now %>
 
-#one:
- # name: MyString
-  #email: MyString
-
-#two:
- # name: MyString
-  #email: MyString
+two:
+  name: "Archer Example"
+  email: "archer@example.com"
+  password_digest: <%= BCrypt::Password.create('password') %>
+  activated: true
+  activated_at: <%= Time.zone.now %>

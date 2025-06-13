@@ -1,0 +1,20 @@
+# test/fixtures/microposts.yml
+one:
+  content: "This is micropost one for user one."
+  created_at: <%= 10.minutes.ago %>
+  user: one
+
+two:
+  content: "This is micropost two for user one."
+  created_at: <%= 5.minutes.ago %>
+  user: one
+
+three:
+  content: "This is a micropost for user two."
+  created_at: <%= 1.hour.ago %>
+  user: two
+
+most_recent:
+  content: "This is the most recent micropost."
+  created_at: <%= Time.zone.now %>
+  user: archer

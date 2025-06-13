@@ -1,4 +1,6 @@
 Rails.application.routes.draw do
+  get "microposts/create"
+  get "microposts/destroy"
   get "password_resets/new"
   get "password_resets/edit"
   get "/login",  to: "sessions#new"
