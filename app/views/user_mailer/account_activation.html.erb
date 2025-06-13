@@ -1,0 +1,5 @@
+<h1>Activate your account</h1>
+<p>
+  Click the link below to activate:
+</p>
+<%= link_to "Activate", edit_account_activation_url(@user.activation_token, email: @user.email) %>

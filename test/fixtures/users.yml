@@ -1,0 +1,14 @@
+# test/fixtures/users.yml
+one:
+  name: "Michael Example"
+  email: "michael@example.com"
+  password_digest: <%= BCrypt::Password.create('password') %>
+  activated: true
+  activated_at: <%= Time.zone.now %>
+
+two:
+  name: "Archer Example"
+  email: "archer@example.com"
+  password_digest: <%= BCrypt::Password.create('password') %>
+  activated: true
+  activated_at: <%= Time.zone.now %>
