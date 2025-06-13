@@ -20,4 +20,6 @@ Rails.application.routes.draw do
 
   resources :users
   resources :microposts
+
+  get "/microposts", to: "static_pages#home"
 end

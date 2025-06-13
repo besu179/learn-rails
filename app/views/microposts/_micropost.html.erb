@@ -7,10 +7,17 @@
           <%= link_to micropost.user.name, micropost.user %>
         </span>
       </div>
-      <div class="content"><%= micropost.content %></div>
+      <div 
+        class="content"><%= micropost.content %>
+        <%= image_tag micropost.image if micropost.image.attached? %>
+      </div>
+
       <small class="text-muted">
           Posted <%= time_ago_in_words(micropost.created_at) %> ago.
       </small>
+      <% if current_user?(micropost.user) %>
+          <%= link_to "delete", micropost, data: { "turbo-method": :delete, turbo_confirm: "You sure?" } %>
+      <% end %>
     </div>
   </div>
 </li>
