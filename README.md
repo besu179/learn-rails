@@ -4,7 +4,7 @@
 ![Rails Version](https://img.shields.io/badge/Rails-7.1.3-blueviolet)
 ![Database](https://img.shields.io/badge/Database-SQLite3-lightgrey)
 
-This repository contains my implementation of the Rails application developed while following **Chapters 3 through 14** of [Book Title]. Unlike the book's examples, this project uses the **latest stable versions** of Ruby (3.2.2) and Rails (7.1.3), with modern practices and security updates applied throughout.
+This repository contains my implementation of the Rails application developed while following **Chapters 3 through 14** of Ruby on Rails Tutorial_ Learn Web Development with Rails, -- Michael Hartl -- 7th, 2022. Unlike the book's examples, this project uses the **latest stable versions** of Ruby (3.2.2) and Rails (7.1.3), with modern practices and security updates applied throughout.
 
 ## 📖 Book Progress
 ```mermaid
